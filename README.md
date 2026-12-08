@@ -47,10 +47,6 @@ government, commerce, education, media and more.
   <img src="./charts-lightblue/0-profile-details.svg" alt="Contributions" width="95%"/>
 </p>
 <p align="center">
-  <img src="./charts-lightblue/1-repos-per-language.svg" alt="Repos per language" height="180"/>
-  <img src="./charts-lightblue/2-most-commit-language.svg" alt="Most commit language" height="180"/>
-</p>
-<p align="center">
   <img src="./charts-lightblue/3-stats.svg" alt="Stats" height="180"/>
   <img src="./charts-lightblue/4-productive-time.svg" alt="Productive time" height="180"/>
 </p>
