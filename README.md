@@ -2,10 +2,10 @@
 <h3 align="center">Senior Software Engineer · Team Lead · Payments, GovTech & AI platforms</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/wakoya-kumsa-3822751b6"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:wakweyakumsa@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Addis%20Ababa-UTC%2B3-2E7D32?style=for-the-badge" alt="Addis Ababa, UTC+3"/>
-  <img src="https://img.shields.io/badge/Open%20to-remote%20roles-6E40C9?style=for-the-badge" alt="Open to remote roles"/>
+  <a href="https://www.linkedin.com/in/wakoya-kumsa-3822751b6"><img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:wakweyakumsa@gmail.com"><img src="https://img.shields.io/badge/Email-3B82F6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Addis%20Ababa-UTC%2B3-60A5FA?style=for-the-badge" alt="Addis Ababa, UTC+3"/>
+  <img src="https://img.shields.io/badge/Open%20to-remote%20roles-2563EB?style=for-the-badge" alt="Open to remote roles"/>
 </p>
 
 I build production systems where correctness matters: payment gateways and fintech platforms, national
@@ -39,18 +39,18 @@ leading the teams that build them.
 ## 📊 GitHub stats
 
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Contributions" width="95%"/>
+  <img src="./charts-lightblue/0-profile-details.svg" alt="Contributions" width="95%"/>
 </p>
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" height="180"/>
-  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most commit language" height="180"/>
+  <img src="./charts-lightblue/1-repos-per-language.svg" alt="Repos per language" height="180"/>
+  <img src="./charts-lightblue/2-most-commit-language.svg" alt="Most commit language" height="180"/>
 </p>
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Stats" height="180"/>
-  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time" height="180"/>
+  <img src="./charts-lightblue/3-stats.svg" alt="Stats" height="180"/>
+  <img src="./charts-lightblue/4-productive-time.svg" alt="Productive time" height="180"/>
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=wako-coder&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
+  <img src="https://streak-stats.demolab.com/?user=wako-coder&background=EAF4FF&border=BFDBFE&stroke=93C5FD&ring=2563EB&fire=3B82F6&currStreakNum=1E3A8A&sideNums=1D4ED8&currStreakLabel=1D4ED8&sideLabels=1E3A8A&dates=3B82F6&border_radius=6" alt="Contribution streak"/>
 </p>
 
 <p align="center">
