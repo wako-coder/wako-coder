@@ -14,15 +14,13 @@ government, commerce, education, media and more.
 
 ## 💼 What I build
 
-- **Fintech & payments** – payment gateways, merchant apps and dashboards, bank and wallet integrations, settlement and reconciliation
-- **GovTech** – national, bilingual public-sector platforms and e-procurement / tender portals
-- **E-commerce & marketplaces** – online stores, multi-vendor marketplaces, corporate and commerce websites
-- **Education** – learning management systems and online learning platforms
-- **Mobile apps** – Flutter apps for merchants, consumers and on-demand services, released to Google Play and the App Store
-- **Business systems** – ERP implementations (Odoo), POS and inventory systems
-- **Media & community** – multilingual digital publishing, subscription platforms with SMS onboarding, volunteer matching
-- **AI products** – LLM pipelines for document analysis, AI customer-chat assistants, evaluation and verification layers
-- **Leadership** – team lead, product owner and former CTO: architecture, code review, releases and production operations
+- **Fintech & payments** – gateways, merchant apps, bank and wallet integrations, settlement and reconciliation
+- **GovTech & e-procurement** – national, bilingual public-sector platforms and tender portals
+- **Commerce, education & media** – marketplaces, online stores, learning platforms, multilingual publishing
+- **Mobile & business systems** – Flutter apps on Google Play and the App Store, ERP (Odoo), POS and inventory
+- **AI products** – LLM pipelines for document analysis and AI chat assistants, with evaluation and verification
+
+**Currently:** leading engineering teams on production platforms · open to remote roles
 
 ## 🛠️ Tech stack
 
