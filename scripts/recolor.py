@@ -14,6 +14,12 @@ MAP = {
     "#f7523f": "#3B82F6",  # Blade
     "#f34b7d": "#93C5FD",  # C++
     "#663399": "#2563EB",  # CSS
+    "#3572a5": "#1E40AF",  # Python
+    "#00add8": "#38BDF8",  # Go
+    "#b07219": "#0EA5E9",  # Java
+    "#00b4ab": "#7DD3FC",  # Dart
+    "#563d7c": "#0284C7",  # CSS alt
+    "#e34c26": "#0369A1",  # HTML
 }
 
 for svg in SRC.glob("*.svg"):

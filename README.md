@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Wakoya Kumsa 👋</h1>
-<h3 align="center">Senior Software Engineer · Team Lead · Payments, GovTech & AI platforms</h3>
+<h3 align="center">Senior Software Engineer · Team Lead · Web, Mobile & AI products</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/wakoya-kumsa-3822751b6"><img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -8,33 +8,38 @@
   <img src="https://img.shields.io/badge/Open%20to-remote%20roles-2563EB?style=for-the-badge" alt="Open to remote roles"/>
 </p>
 
-I build production systems where correctness matters: payment gateways and fintech platforms, national
-government services, and LLM-powered products. Five years of designing, shipping and running them, and
-leading the teams that build them.
+I design and build software end to end: web platforms, mobile apps, business systems and AI products, from the
+first idea to production, and I lead the teams that keep them running. Five years of shipping across fintech,
+government, commerce, education, media and more.
 
-## 💼 What I do
+## 💼 What I build
 
-- **Payments & fintech** – gateway integrations with banks and wallets, idempotent transaction processing, settlement and reconciliation, merchant onboarding and KYC
-- **GovTech** – large, bilingual public-sector platforms used nationwide
-- **AI products** – LLM pipelines for document extraction and analysis, with evaluation and verification layers
+- **Fintech & payments** – payment gateways, merchant apps and dashboards, bank and wallet integrations, settlement and reconciliation
+- **GovTech** – national, bilingual public-sector platforms and e-procurement / tender portals
+- **E-commerce & marketplaces** – online stores, multi-vendor marketplaces, corporate and commerce websites
+- **Education** – learning management systems and online learning platforms
+- **Mobile apps** – Flutter apps for merchants, consumers and on-demand services, released to Google Play and the App Store
+- **Business systems** – ERP implementations (Odoo), POS and inventory systems
+- **Media & community** – multilingual digital publishing, subscription platforms with SMS onboarding, volunteer matching
+- **AI products** – LLM pipelines for document analysis, AI customer-chat assistants, evaluation and verification layers
 - **Leadership** – team lead, product owner and former CTO: architecture, code review, releases and production operations
 
 ## 🛠️ Tech stack
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-1D4ED8?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-2563EB?style=flat-square&logo=laravel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3B82F6?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-1E40AF?style=flat-square&logo=fastapi&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-1D4ED8?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-2563EB?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-3B82F6?style=flat-square&logo=react&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-1E40AF?style=flat-square&logo=flutter&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1D4ED8?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-2563EB?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-3B82F6?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1E40AF?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-1D4ED8?style=flat-square&logo=linux&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/CI%2FCD-2563EB?style=flat-square&logo=githubactions&logoColor=white)
 
 ## 📊 GitHub stats
 
