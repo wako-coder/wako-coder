@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/workflows/profile-charts.yml", "scripts/recolor.py"]
+    paths: [".github/workflows/profile-charts.yml", "scripts/recolor.py", "scripts/big_stats.py"]
 
 permissions:
   contents: write
@@ -33,6 +33,9 @@ jobs:
         with:
           ref: main
       - run: python3 scripts/recolor.py
+      - run: python3 scripts/big_stats.py
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

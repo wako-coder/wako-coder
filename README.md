@@ -45,8 +45,7 @@ government, commerce, education, media and more.
   <img src="./charts-lightblue/0-profile-details.svg" alt="Contributions" width="95%"/>
 </p>
 <p align="center">
-  <img src="./charts-lightblue/3-stats.svg" alt="Stats" height="180"/>
-  <img src="./charts-lightblue/4-productive-time.svg" alt="Productive time" height="180"/>
+  <img src="./charts-lightblue/big-stats.svg" alt="GitHub at a glance" width="95%"/>
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=wako-coder&background=EAF4FF&border=BFDBFE&stroke=93C5FD&ring=2563EB&fire=3B82F6&currStreakNum=1E3A8A&sideNums=1D4ED8&currStreakLabel=1D4ED8&sideLabels=1E3A8A&dates=3B82F6&border_radius=6" alt="Contribution streak"/>
